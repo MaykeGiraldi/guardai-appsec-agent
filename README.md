@@ -101,6 +101,14 @@ O arquivo `lab/app_corrigido.py` usa parâmetros vinculados na consulta SQL. Ess
 
 **Use somente em localhost e com os dados de demonstração incluídos.** Não publique a aplicação vulnerável em uma rede ou servidor acessível externamente.
 
+## Validação prática
+
+Os testes do laboratório foram realizados em ambiente local e concluídos sem problemas. A aplicação vulnerável apresentou o comportamento esperado para a demonstração de SQL Injection, e a análise do GuardAI identificou a falha e orientou a correção com consulta parametrizada.
+
+Após a alteração, a implementação corrigida foi revisada novamente. O agente também foi utilizado com a skill de análise de vulnerabilidades e solicitou contexto antes de orientar ações.
+
+O detalhamento das verificações está em [docs/validation-results.md](docs/validation-results.md).
+
 ## Referências
 
 - DIO Agent: https://github.com/digitalinnovationone/dio-agent
