@@ -1,11 +1,29 @@
-# Skills do GuardAI
+# Skills do DIO Agent
 
-As skills definem procedimentos especializados que o agente deve seguir em determinados tipos de solicitação.
+## O que é uma skill
 
-## Skill disponível
+Uma **skill** é um guia passo a passo que ensina o agente a executar uma tarefa específica bem feita. Em vez de deixar o agente improvisar, a skill dá um processo claro a seguir.
 
-| Skill | Quando utilizar |
-|---|---|
-| [vulnerability-analysis](vulnerability-analysis/SKILL.md) | Analisar, priorizar e orientar a correção de vulnerabilidades em aplicações. |
+Cada skill fica em uma pasta com um arquivo `SKILL.md`, no formato do padrão aberto de skills para agentes. O que faz o DIO Agent usar a skill é o registro dela no `AGENTS.md`.
 
-Para incluir uma nova skill, crie uma pasta com um arquivo `SKILL.md`, descreva o nome e a finalidade no cabeçalho e registre o gatilho de uso no `AGENTS.md`.
+## Como o agente usa as skills
+
+O estudante não precisa "chamar" a skill. Basta conversar de forma natural. O agente identifica a necessidade e aplica a skill certa por trás dos panos.
+
+Por exemplo, se o estudante diz "não sei por onde começar", o agente usa a skill de plano de estudos.
+
+A lista oficial de skills, com quando usar cada uma, fica na seção **Skills** do [`AGENTS.md`](../AGENTS.md).
+
+## Skill GuardAI AppSec
+
+A skill `vulnerability-analysis` conduz análises de segurança de aplicações, da coleta de contexto à orientação de correção e validação.
+
+Consulte [SKILL.md](vulnerability-analysis/SKILL.md) para o processo completo e [README.md](vulnerability-analysis/README.md) para a visão geral.
+
+## Como criar uma nova skill
+
+1. Crie uma pasta dentro de `skills/` com um nome curto em inglês (ex.: `study-plan`).
+2. Adicione um arquivo `SKILL.md` com o cabeçalho (`name`, igual ao nome da pasta, e `description`, que diz quando usar a skill) e o processo passo a passo. Use as skills existentes como modelo.
+3. Registre a skill em dois lugares: na tabela da seção **Skills** do `AGENTS.md`, para o agente saber quando usá-la, e na tabela de skills do `README.md`, para o estudante saber que ela existe.
+
+Mantenha a skill curta e direta. Ela é lida pelo agente a cada uso, então cada linha a mais custa tokens.
