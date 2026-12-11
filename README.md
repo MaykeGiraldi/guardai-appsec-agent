@@ -58,6 +58,10 @@ O projeto parte da estrutura e das convenções do [DIO Agent](https://github.co
 
 Esta versão adiciona uma especialização de AppSec e um laboratório local para demonstrar SQL Injection e sua correção com consultas parametrizadas.
 
+## Melhoria adicionada
+
+Além da análise de vulnerabilidades, o GuardAI incorpora uma etapa obrigatória de entendimento do contexto antes de orientar ações. A avaliação diferencia evidências de hipóteses e justifica impacto, probabilidade e severidade. O agente também explica a diferença entre classificações CWE e técnicas MITRE ATT&CK.
+
 ## Ambiente
 
 A pasta `lab/` contém uma aplicação didática mínima em Flask e SQLite. Para preparar o ambiente:
