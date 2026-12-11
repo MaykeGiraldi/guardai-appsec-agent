@@ -30,13 +30,22 @@ A base de conhecimento reúne conceitos de vulnerabilidade, ameaça, risco, conf
 ```text
 guardai-appsec-agent/
 ├── AGENTS.md
+├── CLAUDE.md
 ├── README.md
 ├── agent/
 │   ├── persona.md
 │   └── knowledge/
+│       ├── dio-platform.md
+│       ├── learning-experiences.md
 │       └── security-basics.md
 ├── skills/
 │   ├── README.md
+│   ├── ai-builder-path/SKILL.md
+│   ├── explain-concept/SKILL.md
+│   ├── portfolio-review/SKILL.md
+│   ├── study-plan/SKILL.md
+│   ├── unblock-challenge/SKILL.md
+│   ├── web-search/SKILL.md
 │   └── vulnerability-analysis/
 │       ├── SKILL.md
 │       └── README.md
@@ -45,11 +54,13 @@ guardai-appsec-agent/
 │   ├── app_vulnerable.py
 │   ├── app_corrigido.py
 │   └── requirements.txt
-├── docs/
-│   ├── architecture.md
-│   ├── usage.md
-│   └── security-review.md
-└── .gitignore
+└── docs/
+    ├── architecture.md
+    ├── glossary.md
+    ├── security-review.md
+    ├── usage.md
+    ├── validation-results.md
+    └── youcom-mcp.md
 ```
 
 ## Base utilizada
@@ -57,6 +68,10 @@ guardai-appsec-agent/
 O projeto parte da estrutura e das convenções do [DIO Agent](https://github.com/digitalinnovationone/dio-agent), mantido pela Digital Innovation One. O repositório original utiliza `AGENTS.md` como ponto central de instruções, `agent/persona.md` para definir o comportamento e `skills/` para procedimentos especializados.
 
 Esta versão adiciona uma especialização de AppSec e um laboratório local para demonstrar SQL Injection e sua correção com consultas parametrizadas.
+
+## Skills mantidas do DIO Agent
+
+As skills originais de plano de estudos, explicação de conceitos, revisão de portfólio, pesquisa na web e apoio aos desafios foram mantidas. A skill `vulnerability-analysis` foi adicionada para a especialização em AppSec.
 
 ## Melhoria adicionada
 
