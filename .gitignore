@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Banco de dados local do laboratório
+lab/*.db
+lab/*.db-journal
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
